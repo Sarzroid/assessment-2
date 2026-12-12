@@ -81,6 +81,12 @@ console.log("Total Value: N" + stockValue(clinicInventory).toFixed(2));
 console.log("\n--- TESTING addItem ---");
 addItem(clinicInventory, { name: "Cough Syrup", quantity: 15, price: 8.00 });
 
+// checking if the New item is added to the ClinicInventory
+console.log( "The New Item Added is:", clinicInventory[clinicInventory.length -1]);
+
+// printing all the items in the main clinic Inventory to confirm it is being added successfully
+console.log("The Updated Array Item List Are:", clinicInventory);
+
 console.log("\n--- TESTING sellItem ---");
 sellItem(clinicInventory, "Medical Masks", 10); 
 sellItem(clinicInventory, "Thermometers", 5);   
